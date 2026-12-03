@@ -1,5 +1,7 @@
 # Three-colourability of random 5-regular graphs
 
+> This whole repo is AI-generated. I asked Codex to solve a longstanding open problem, and it came back with a solution to this one. Pretty cool. I hope it’s a real solution and that my tokens went to a good cause.
+
 A machine-checked proof of [QED-E060](https://github.com/floration/QED/blob/fa93227365b865d0c86685d7ed1ee67aef8b55be/problems/QED-E060/Statement.lean), using Lean 4 and Mathlib.
 
 **Theorem.** Let $G_n$ be chosen uniformly from the simple 5-regular graphs on the labelled vertex set $\{1,\ldots,n\}$. Then
