@@ -12,7 +12,7 @@ $$
 
 Díaz, Kaporis, Kemkes, Kirousis, Pérez and Wormald reduced the problem to a global maximum of an overlap function. This repository proves the maximum by combining an analytic neighbourhood argument with a finite certificate covering the remaining domain. Lean checks the certificate and the probabilistic argument. [Díaz et al., *Journal of Graph Theory* 61 (2009), 157–191](https://doi.org/10.1002/jgt.20369)
 
-[Read the proof](docs/proof.md) · [Verify the theorem](docs/verification.md) · [Lean entry point](research/qed-e060/VerifiedClaim.lean)
+[Paper (PDF)](docs/paper.pdf) · [LaTeX source](docs/paper.tex) · [Read the proof](docs/proof.md) · [Verify the theorem](docs/verification.md) · [Lean entry point](research/qed-e060/VerifiedClaim.lean)
 
 ## Build and verify
 
